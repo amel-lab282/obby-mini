@@ -1,4 +1,3 @@
-```
 import streamlit as st
 import streamlit.components.v1 as components
 
@@ -69,4 +68,3 @@ try:
     components.html(html_code, height=900, scrolling=False)
 except FileNotFoundError:
     st.error("Berkas 'Obby_Development_Guide.html' tidak ditemukan! Pastikan berkas HTML diletakkan di folder yang sama dengan app.py.")
-```
